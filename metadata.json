@@ -1,0 +1,6 @@
+{
+  "name": "ChatBoy",
+  "description": "AI-powered personal mobile assistant designed to simplify daily smartphone interactions through voice and text commands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
